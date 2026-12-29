@@ -1,0 +1,21 @@
+{
+  "name": "Five Star Engineering (5S)",
+  "short_name": "5S Engineering",
+  "description": "All kind engineering, iron fabrication (MS & SS), HSG CNC laser cutting, FRP fiber work, solar structures, boilers, cooling towers, and wooden interiors in Karachi.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "assets/images/brand/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/brand/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

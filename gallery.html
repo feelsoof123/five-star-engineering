@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Gallery | Five Star Engineering (5S)</title>
+  <meta name="description" content="Browse Five Star Engineering's portfolio: CNC laser cutting, MS structures, iron stairs, solar structures, parking shades, boilers, cooling towers, trolleys, windows, and wooden works." />
+  <meta name="keywords" content="Five Star Engineering Gallery, CNC Gates Karachi, Iron Stairs, Solar Structures, Parking Shades, Transfer Trolleys, Window Grills, Wooden Interiors" />
+  <meta name="author" content="Five Star Engineering (5S) — Nayyar Abbas" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b0d10" />
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_PK" />
+  <meta property="og:site_name" content="Five Star Engineering (5S)" />
+  <meta property="og:title" content="Project Gallery | Five Star Engineering (5S)" />
+  <meta property="og:description" content="Browse completed CNC laser cutting, MS structures, iron stairs, solar structures, parking shades, boilers, cooling towers, trolleys, windows &amp; wooden works." />
+  <meta property="og:image" content="assets/images/brand/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Five Star Engineering (5S) — Project Gallery" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Project Gallery | Five Star Engineering (5S)" />
+  <meta name="twitter:description" content="Browse completed CNC laser cutting, MS structures, iron stairs, solar structures, parking shades, boilers, cooling towers, trolleys, windows &amp; wooden works." />
+  <meta name="twitter:image" content="assets/images/brand/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Five Star Engineering (5S) Banner" />
+
+  <!-- Favicons & App Icons -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/brand/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="pdf-banner-wrap">
+      <a href="index.html" title="Five Star Engineering — Home">
+        <img src="assets/images/brand/header-banner.jpg" alt="Five Star Engineering 5S Banner" class="pdf-banner-img" />
+      </a>
+    </div>
+  </header>
+
+  <div class="navbar-wrap">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-brand-mini">
+          <img src="assets/images/brand/logo-5s.jpg" alt="5S Logo" />
+          <div>FIVE STAR <span>ENGINEERING</span></div>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Request Quote &rarr;</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="badge">Portfolio</span>
+      <h1>Project <span>Gallery</span></h1>
+      <p>Filter our completed fabrication, CNC laser, industrial, solar, and interior projects. Click any photo to view full screen.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="gallery-controls">
+        <div class="filter-pills" id="galleryFilters"></div>
+        <div class="gallery-count" id="galleryCount"></div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button class="lightbox-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <div class="lightbox-inner">
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+      </div>
+    </div>
+    <button class="lightbox-next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/brand/logo-5s.jpg" alt="5S Five Star Engineering Logo" />
+          <h3>FIVE STAR ENGINEERING</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">All kind engineering, iron fabrication (MS &amp; SS), HSG CNC laser cutting, FRP fiber work, and industrial solutions since 2015.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; CEO Message</a></li>
+            <li><a href="services.html">Services &amp; Equipment</a></li>
+            <li><a href="gallery.html">Project Gallery</a></li>
+            <li><a href="clients.html">Our Clients</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Core Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">HSG CNC Laser Cutting</a></li>
+            <li><a href="services.html">MS Structure &amp; Piping</a></li>
+            <li><a href="services.html">Solar &amp; Parking Shades</a></li>
+            <li><a href="services.html">Boilers, Tanks &amp; Towers</a></li>
+            <li><a href="services.html">FRP &amp; Electrical Items</a></li>
+            <li><a href="services.html">Wooden &amp; Interior Works</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-links">
+            <li style="color: var(--text-muted); font-size: 0.9rem;">SC-13, Sector 19, Korangi, Near Taj Gasoline &amp; Petrol Pump, Korangi Industrial Area, Main Road, Karachi.</li>
+            <li><a href="tel:+923128876567">+92-312-8876567 (Nayyar Abbas)</a></li>
+            <li><a href="tel:+923162629560">+92-316-2629560 (Nayyar Abbas)</a></li>
+            <li style="color: var(--accent); font-weight: 600; font-size: 0.9rem;">NTN: 3908759-0</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2015&ndash;2026 Five Star Engineering (5S). All Rights Reserved.</span>
+        <span>Korangi Industrial Area, Karachi &bull; Ownership</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gallery-data.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
