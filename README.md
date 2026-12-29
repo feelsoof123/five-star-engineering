@@ -168,6 +168,16 @@ five-star-engineering/
 
 ---
 
+## Developer
+
+- **Name:** Shaiekh Fielsouf Ansari
+- **Call:** [+92-333-1255512](tel:+923331255512) &bull; [+92-311-1855512](tel:+923111855512)
+- **WhatsApp:** [0311-1855512](https://wa.me/923111855512)
+- **Email:** [feelsoof123@gmail.com](mailto:feelsoof123@gmail.com)
+- **GitHub:** [github.com/feelsoof123](https://github.com/feelsoof123)
+
+---
+
 <div align="center">
   <sub>&copy; 2015&ndash;2026 <strong>Five Star Engineering (5S)</strong>. All Rights Reserved.</sub>
 </div>
