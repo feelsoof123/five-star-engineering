@@ -93,6 +93,68 @@ document.addEventListener('DOMContentLoaded', () => {
     img.setAttribute('draggable', 'false');
   });
 
+  // Developer Card -> Button-Triggered Popup Modal (hidden by default)
+  const devCard = document.querySelector('.dev-card');
+  if (devCard) {
+    const triggerWrap = document.createElement('div');
+    triggerWrap.className = 'dev-trigger-wrap';
+
+    const triggerBtn = document.createElement('button');
+    triggerBtn.type = 'button';
+    triggerBtn.className = 'dev-trigger-btn';
+    triggerBtn.setAttribute('aria-expanded', 'false');
+    triggerBtn.setAttribute('aria-haspopup', 'dialog');
+    triggerBtn.innerHTML = `
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="16 18 22 12 16 6"></polyline>
+        <polyline points="8 6 2 12 8 18"></polyline>
+      </svg>
+      <span>Developer Card</span>
+    `;
+    triggerWrap.appendChild(triggerBtn);
+
+    devCard.parentNode.insertBefore(triggerWrap, devCard);
+
+    const modal = document.createElement('div');
+    modal.className = 'dev-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-label', 'Website Developer Details');
+
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'dev-modal-close';
+    closeBtn.setAttribute('aria-label', 'Close Developer Card');
+    closeBtn.innerHTML = '&times;';
+
+    devCard.insertBefore(closeBtn, devCard.firstChild);
+    modal.appendChild(devCard);
+    document.body.appendChild(modal);
+
+    function openDevModal() {
+      modal.classList.add('open');
+      triggerBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDevModal() {
+      modal.classList.remove('open');
+      triggerBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    triggerBtn.addEventListener('click', openDevModal);
+    closeBtn.addEventListener('click', closeDevModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeDevModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        closeDevModal();
+      }
+    });
+  }
+
   // Contact / Quote Form -> Direct WhatsApp Quote Builder
   const quoteForm = document.getElementById('quoteForm');
   if (quoteForm) {
