@@ -24,4 +24,20 @@
     <loc>https://feelsoof123.github.io/five-star-engineering/contact.html</loc>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://feelsoof123.github.io/five-star-engineering/faq.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://feelsoof123.github.io/five-star-engineering/privacy-policy.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://feelsoof123.github.io/five-star-engineering/terms.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://feelsoof123.github.io/five-star-engineering/sitemap.html</loc>
+    <priority>0.4</priority>
+  </url>
 </urlset>

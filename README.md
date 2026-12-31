@@ -69,6 +69,11 @@ Operating since **2015** in **Korangi Industrial Area, Karachi**, Five Star Engi
 | **Gallery** | [`gallery.html`](https://feelsoof123.github.io/five-star-engineering/gallery.html) | Dynamic filterable gallery of **76 project photos** with keyboard-friendly full-screen Lightbox modal |
 | **Clients** | [`clients.html`](https://feelsoof123.github.io/five-star-engineering/clients.html) | Live-searchable directory of **35+ corporate & industrial clients** plus partner logo sheets |
 | **Contact** | [`contact.html`](https://feelsoof123.github.io/five-star-engineering/contact.html) | Direct contact info, interactive **WhatsApp Quote Builder** form & embedded Google Map |
+| **FAQ** | [`faq.html`](https://feelsoof123.github.io/five-star-engineering/faq.html) | Frequently asked questions about quotes, CNC laser work, site visits, FBR billing & timelines |
+| **Privacy Policy** | [`privacy-policy.html`](https://feelsoof123.github.io/five-star-engineering/privacy-policy.html) | Static website privacy notice, WhatsApp form handling & third-party services |
+| **Terms** | [`terms.html`](https://feelsoof123.github.io/five-star-engineering/terms.html) | Terms & conditions for site usage, quotations, IP & governing law |
+| **HTML Sitemap** | [`sitemap.html`](https://feelsoof123.github.io/five-star-engineering/sitemap.html) | Human-readable directory of all pages, gallery categories & technical files |
+| **404 Page** | [`404.html`](https://feelsoof123.github.io/five-star-engineering/404.html) | Custom GitHub Pages not-found page with quick navigation & WhatsApp support |
 
 ---
 
@@ -114,6 +119,17 @@ five-star-engineering/
 ├── gallery.html             # Filterable project gallery + lightbox
 ├── clients.html             # Searchable client directory + partner logos
 ├── contact.html             # Contact details, WhatsApp quote form & map
+├── faq.html                 # Frequently asked questions (accordion)
+├── privacy-policy.html      # Privacy policy notice
+├── terms.html               # Terms & conditions
+├── sitemap.html             # Human-readable HTML sitemap
+├── 404.html                 # Custom GitHub Pages 404 error page
+├── .nojekyll                # Disable Jekyll processing on GitHub Pages
+├── .gitignore               # Ignore OS/editor temporary files
+├── .gitattributes           # Line-ending & binary asset rules
+├── LICENSE                  # Copyright notice (All Rights Reserved)
+├── SECURITY.md              # Vulnerability & issue reporting policy
+├── humans.txt               # Company & developer credits
 ├── favicon.ico              # Multi-size browser favicon (16/32/48)
 ├── site.webmanifest         # App icon & theme metadata
 ├── robots.txt               # Search engine crawler instructions
@@ -141,7 +157,7 @@ five-star-engineering/
    ```js
    {
      src: "assets/images/gallery/new-cnc-gate.jpg",
-     category: "cnc", // cnc | structure | tanks-boilers | solar-shades | trolleys | windows | wooden | machinery
+     category: "cnc", // cnc | doors | structure | tanks-boilers | solar-shades | trolleys | windows | wooden | machinery
      title: "Custom CNC Gate",
      desc: "Short project description"
    },
