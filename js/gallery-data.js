@@ -16,6 +16,7 @@
 const GALLERY_CATEGORIES = [
   { id: "all", label: "All Projects" },
   { id: "cnc", label: "CNC & Laser" },
+  { id: "doors", label: "Doors" },
   { id: "structure", label: "MS Structure & Stairs" },
   { id: "tanks-boilers", label: "Tanks, Boilers & Towers" },
   { id: "solar-shades", label: "Solar & Parking Shades" },
@@ -28,16 +29,19 @@ const GALLERY_CATEGORIES = [
 const GALLERY_ITEMS = [
   // --- CNC & Laser Cutting ---
   { src: "assets/images/gallery/hsg-cnc-laser-machine.jpg", category: "cnc", title: "HSG CNC Laser Cutting Machine", desc: "High-precision industrial CNC fiber laser cutting system" },
-  { src: "assets/images/gallery/cnc-railing-1.jpg", category: "cnc", title: "CNC Laser Stair Railing", desc: "Custom ornamental laser-cut staircase railing" },
-  { src: "assets/images/gallery/cnc-ceiling-gate.jpg", category: "cnc", title: "CNC Ceiling & Entrance Gate", desc: "Architectural laser-cut ceiling canopy and main gate" },
-  { src: "assets/images/gallery/cnc-gate-panel.jpg", category: "cnc", title: "Decorative CNC Gate Panel", desc: "Intricate geometric & floral laser-cut gate design" },
+  { src: "assets/images/gallery/cnc-gate-panel.jpg", category: "cnc", title: "CNC Laser Stair Railing", desc: "Custom ornamental laser-cut curved staircase railing" },
+  { src: "assets/images/gallery/cnc-railing-1.jpg", category: "cnc", title: "CNC Ceiling & Entrance Screen", desc: "Architectural laser-cut ceiling canopy and decorative side screen" },
   { src: "assets/images/gallery/cnc-stairs-trio.jpg", category: "cnc", title: "Modern CNC Staircase Designs", desc: "Interior & exterior laser-cut staircase balustrades" },
-  { src: "assets/images/gallery/cnc-work-frame-1.jpg", category: "cnc", title: "On-Site Gate Frame Fabrication", desc: "Heavy steel gate frame assembly and welding" },
-  { src: "assets/images/gallery/cnc-work-frame-2.jpg", category: "cnc", title: "Workshop Gate Fabrication", desc: "Precision layout and welding of custom gate frame" },
-  { src: "assets/images/gallery/cnc-gate-maroon.jpg", category: "cnc", title: "Modern Geometric Steel Door", desc: "Custom fabricated maroon architectural steel door" },
-  { src: "assets/images/gallery/cnc-gate-green.jpg", category: "cnc", title: "Industrial Main Gate", desc: "Heavy-duty dual-tone fabricated facility gate" },
-  { src: "assets/images/gallery/cnc-gate-grey.jpg", category: "cnc", title: "Louvered Steel Gate", desc: "Modern angled-louver privacy steel gate" },
-  { src: "assets/images/gallery/cnc-gate-red-wide.jpg", category: "cnc", title: "Double-Leaf CNC Accent Gate", desc: "Wide residential/commercial gate with CNC laser inserts" },
+
+  // --- Doors & Gates ---
+  { src: "assets/images/gallery/cnc-gate-maroon.jpg", category: "doors", title: "Louvered Grey & Maroon Steel Doors", desc: "Modern angled-louver grey metal door and maroon geometric steel door" },
+  { src: "assets/images/gallery/cnc-work-frame-2.jpg", category: "doors", title: "Modern Geometric Steel Door", desc: "Custom fabricated maroon steel door with stainless steel accent strips" },
+  { src: "assets/images/gallery/window-grill-1.jpg", category: "doors", title: "Heavy Security Mesh Door", desc: "Reinforced MS safety mesh door with decorative top arch" },
+  { src: "assets/images/gallery/cnc-ceiling-gate.jpg", category: "doors", title: "Decorative CNC Gate Door", desc: "Intricate geometric & floral laser-cut gold and black entrance gate" },
+  { src: "assets/images/gallery/cnc-gate-grey.jpg", category: "doors", title: "Double-Leaf CNC Accent Gate", desc: "Wide residential/commercial double-leaf gate with CNC laser inserts" },
+  { src: "assets/images/gallery/cnc-work-frame-1.jpg", category: "doors", title: "Industrial Main Gate", desc: "Heavy-duty dual-tone fabricated industrial facility gate" },
+  { src: "assets/images/gallery/cnc-gate-green.jpg", category: "doors", title: "On-Site Gate Frame Fabrication", desc: "Heavy steel gate frame assembly and welding by our team" },
+  { src: "assets/images/gallery/cnc-gate-red-wide.jpg", category: "doors", title: "Workshop Gate Frame Fabrication", desc: "Precision layout and welding of custom steel gate frame" },
 
   // --- MS Structure, Piping & Stairs ---
   { src: "assets/images/gallery/metal-multiple-pipe.jpg", category: "structure", title: "Metal Multiple Piping Network", desc: "Industrial stainless/MS multi-line process piping" },
@@ -86,14 +90,13 @@ const GALLERY_ITEMS = [
   { src: "assets/images/gallery/trolley-9.jpg", category: "trolleys", title: "Multi-Shelf Cage Trolley", desc: "Enclosed warehouse distribution trolley" },
 
   // --- Windows & Safety Grills ---
-  { src: "assets/images/gallery/window-grill-1.jpg", category: "windows", title: "Minimalist Linear Window Grill", desc: "Modern horizontal & vertical square-bar security grill" },
-  { src: "assets/images/gallery/window-grill-2.jpg", category: "windows", title: "Geometric Maze Window Grill", desc: "Custom contemporary steel window grill" },
-  { src: "assets/images/gallery/window-grill-3.jpg", category: "windows", title: "Stainless Steel Window Grill", desc: "Brushed SS tubular security window grill" },
+  { src: "assets/images/gallery/window-grill-2.jpg", category: "windows", title: "Matte Black Geometric Grill", desc: "Tall contemporary powder-coated steel grill frame" },
+  { src: "assets/images/gallery/window-grill-3.jpg", category: "windows", title: "Stainless Steel Window Grill", desc: "Brushed SS tubular horizontal security window grill" },
+  { src: "assets/images/gallery/window-grill-4.jpg", category: "windows", title: "Geometric Maze Window Grill", desc: "Custom grey contemporary steel window grill" },
+  { src: "assets/images/gallery/window-grill-5.jpg", category: "windows", title: "Minimalist Linear Window Grill", desc: "Modern horizontal & vertical square-bar security grill" },
+  { src: "assets/images/gallery/window-door-grill.jpg", category: "windows", title: "Wave-Pattern SS Window Grill", desc: "Curved stainless steel vertical bar window grill" },
   { src: "assets/images/gallery/window-balcony-grills.jpg", category: "windows", title: "Ornamental Balcony Railings", desc: "Collection of custom MS & gold-accent balcony grills" },
-  { src: "assets/images/gallery/window-grill-4.jpg", category: "windows", title: "Wave-Pattern SS Window Grill", desc: "Curved stainless steel vertical bar window grill" },
-  { src: "assets/images/gallery/window-grill-5.jpg", category: "windows", title: "Matte Black Geometric Grill", desc: "Powder-coated architectural window frame grill" },
   { src: "assets/images/gallery/window-grill-collage.jpg", category: "windows", title: "Custom Window Grill Designs", desc: "Variety of residential & commercial safety grills" },
-  { src: "assets/images/gallery/window-door-grill.jpg", category: "windows", title: "Heavy Security Mesh Door", desc: "Reinforced MS safety door with decorative top arch" },
 
   // --- Wooden Works ---
   { src: "assets/images/gallery/wooden-work-1.jpg", category: "wooden", title: "Wooden Slatted Ceiling", desc: "Warm timber ceiling slats with circular LED rings" },
