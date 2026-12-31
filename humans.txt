@@ -1,0 +1,17 @@
+/* TEAM */
+Company: Five Star Engineering (5S)
+CEO / Proprietor: Nayyar Abbas
+Location: SC-13, Sector 19, Korangi, Near Taj Gasoline & Petrol Pump, Korangi Industrial Area, Main Road, Karachi, Pakistan
+Contact: +92-312-8876567 / +92-316-2629560
+
+/* DEVELOPER */
+Name: Shaiekh Fielsouf Ansari
+Role: Web Developer & UI Designer
+Email: feelsoof123@gmail.com
+Phone: +92-333-1255512 / +92-311-1855512
+GitHub: https://github.com/feelsoof123
+
+/* SITE */
+Last update: 2026-12-31
+Standards: HTML5, CSS3, ES6 JavaScript
+Hosting: GitHub Pages
